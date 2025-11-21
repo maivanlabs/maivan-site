@@ -1,0 +1,33 @@
+{
+    "siteName": "MAIVAN",
+    "tagline": "Intelligence That Moves Business Forward",
+    "description": "AI, Data Science, Spatial Intelligence, and Research Automation for modern enterprises.",
+    "contact": {
+        "email": "maivanlabs@gmail.com",
+        "location": "Dubai, United Arab Emirates"
+    },
+    "social": {
+        "linkedin": "",
+        "twitter": "",
+        "github": ""
+    },
+    "hero": {
+        "headline": "MAIVAN – Intelligence That Moves Business Forward",
+        "subheadline": "AI, Data Science, Spatial Intelligence, and Research Automation for modern enterprises.",
+        "primaryCTA": "Explore Services",
+        "secondaryCTA": "Contact Us"
+    },
+    "about": {
+        "intro": "Maivan is a UAE-based intelligence studio that blends AI, data science, spatial analytics, and research automation to help organizations make informed, high-impact decisions.",
+        "description": "We work across retail, real estate, government, and experience-led destinations to turn complex data into clarity, speed, and strategic foresight.",
+        "vision": "To empower organizations with actionable intelligence through AI, data engineering, and spatial analytics — transforming how leaders understand markets, customers, and growth opportunities.",
+        "mission": "To deliver accurate, scalable, and governance-aligned data solutions that enable confident decision-making.",
+        "values": [
+            "Precision",
+            "Innovation",
+            "Integrity",
+            "Impact",
+            "Simplicity"
+        ]
+    }
+}

@@ -1,0 +1,57 @@
+[
+    {
+        "id": "ai-data-science",
+        "icon": "fa-chart-line",
+        "title": "AI & Data Science",
+        "items": [
+            "Predictive modelling and forecasting",
+            "Customer segmentation and clustering",
+            "Recommendation systems",
+            "Anomaly and risk detection"
+        ]
+    },
+    {
+        "id": "spatial-intelligence",
+        "icon": "fa-map-marker-alt",
+        "title": "Spatial Intelligence",
+        "items": [
+            "Human Mobility Data (HMD) modelling",
+            "Catchment and trade area analysis",
+            "Visitor profiling & origin–destination",
+            "Footfall, dwell time, and heatmaps"
+        ]
+    },
+    {
+        "id": "research-automation",
+        "icon": "fa-robot",
+        "title": "Research Automation",
+        "items": [
+            "Survey data QC engines",
+            "Automated CATI/CAPI dashboards",
+            "Data processing pipelines",
+            "Questionnaire-to-dashboard workflows"
+        ]
+    },
+    {
+        "id": "data-engineering",
+        "icon": "fa-database",
+        "title": "Data Engineering",
+        "items": [
+            "Data pipelines and ETL (Azure)",
+            "Data warehousing and modelling",
+            "SharePoint workflow automation",
+            "Secure collaboration environments"
+        ]
+    },
+    {
+        "id": "ai-governance",
+        "icon": "fa-balance-scale",
+        "title": "AI Governance",
+        "items": [
+            "AI readiness and risk assessments",
+            "PDPL and NDMO alignment",
+            "Data classification catalogs",
+            "Governance frameworks"
+        ]
+    }
+]

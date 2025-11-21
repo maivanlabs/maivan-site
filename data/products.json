@@ -1,0 +1,34 @@
+[
+    {
+        "id": "hmd-explorer",
+        "title": "Maivan HMD Explorer",
+        "description": "Spatial Intelligence tool for catchment and mobility analytics.",
+        "status": "Coming Soon",
+        "url": "",
+        "image": "assets/images/products/placeholder-hmd.jpg"
+    },
+    {
+        "id": "surveylab",
+        "title": "Maivan SurveyLab",
+        "description": "Automated survey QC and dashboard engine.",
+        "status": "Coming Soon",
+        "url": "",
+        "image": "assets/images/products/placeholder-surveylab.jpg"
+    },
+    {
+        "id": "governance-toolkit",
+        "title": "Maivan Governance Toolkit",
+        "description": "AI and data governance readiness & compliance toolkit.",
+        "status": "Coming Soon",
+        "url": "",
+        "image": "assets/images/products/placeholder-governance.jpg"
+    },
+    {
+        "id": "admin",
+        "title": "Maivan Admin",
+        "description": "Internal admin & monitoring console.",
+        "status": "Internal",
+        "url": "",
+        "image": "assets/images/products/placeholder-admin.jpg"
+    }
+]

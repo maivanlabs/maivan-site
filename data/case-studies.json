@@ -1,0 +1,46 @@
+[
+    {
+        "id": "spatial-catchment-analysis",
+        "sector": "Retail Real Estate",
+        "title": "Spatial Catchment Analysis for a Retail Mall",
+        "summary": "Used Human Mobility Data (HMD) and PostGIS to map visitor origins, optimizing tenant mix and media targeting.",
+        "challenge": "Mall management needed to understand visitor catchment areas and trade zones to optimize tenant mix and marketing spend.",
+        "approach": "Deployed HMD sensors, analyzed 2M+ visitor journeys using PostGIS and Python, created interactive dashboards.",
+        "impact": "35% increase in marketing ROI, better tenant mix alignment, data-driven lease negotiations.",
+        "image": "assets/images/case-studies/placeholder-spatial.jpg",
+        "pdfReport": "assets/documents/case-studies/spatial-catchment-analysis.html"
+    },
+    {
+        "id": "ai-sales-forecasting",
+        "sector": "Retail",
+        "title": "AI-Driven Sales Forecasting for Retail Chain",
+        "summary": "Implemented advanced time series forecasting with external event integration to improve demand planning accuracy.",
+        "challenge": "Inconsistent forecast accuracy (65-70% at SKU level) leading to high inventory costs and frequent stockouts.",
+        "approach": "Developed ensemble models (ARIMA, Prophet, LSTM) with feature engineering for seasonality, promotions, and weather.",
+        "impact": "87% forecast accuracy (up from 68%), 28% reduction in inventory waste, AED 2.1M annual savings.",
+        "image": "assets/images/case-studies/placeholder-forecasting.jpg",
+        "pdfReport": "assets/documents/case-studies/ai-sales-forecasting.html"
+    },
+    {
+        "id": "survey-qc-automation",
+        "sector": "Market Research",
+        "title": "Survey Automation & Quality Control Engine",
+        "summary": "Python-based QC engine automated survey quality control, saving 80% of QC time and reducing data errors by 95%.",
+        "challenge": "Manual QC was taking 2-3 days per 10,000-response survey with inconsistent quality checks and high error rates.",
+        "approach": "Built automated QC engine with speed analysis, pattern detection, logic checks, and NLP for open-ended responses.",
+        "impact": "80% time savings, 95% reduction in data quality issues, real-time flagging during data collection.",
+        "image": "assets/images/case-studies/placeholder-survey.jpg",
+        "pdfReport": "assets/documents/case-studies/survey-automation.html"
+    },
+    {
+        "id": "ai-governance-readiness",
+        "sector": "Government",
+        "title": "AI Governance Readiness Assessment",
+        "summary": "Aligned AI projects with PDPL/NDMO requirements through comprehensive governance framework and risk scoring.",
+        "challenge": "15+ AI projects with unclear PDPL compliance status and no centralized governance framework.",
+        "approach": "Conducted data inventory, risk assessment, gap analysis, and developed governance policies aligned with UAE regulations.",
+        "impact": "100% of AI projects now PDPL-compliant, 40% reduction in project approval time, reduced legal exposure.",
+        "image": "assets/images/case-studies/placeholder-governance.jpg",
+        "pdfReport": "assets/documents/case-studies/ai-governance-readiness.html"
+    }
+]
